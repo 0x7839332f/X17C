@@ -1,12 +1,14 @@
-# X17C
+<img src="docs/banner.png" alt="X17C — a gores client built on DDNet and TClient" width="100%">
 
-[Türkçe](#türkçe) · [English](#english)
+<p align="center"><a href="#türkçe">Türkçe</a> · <a href="#english">English</a></p>
 
 ## Türkçe
 
 X17C, gores oyuncuları için DDNet ve TClient üzerine kurulmuş bir oyun istemcisidir.
 
 **[X17C'yi indir (Windows 10 ve 11, 64 bit)](../../releases/latest/download/X17C-Setup.exe)**
+
+<img src="docs/screenshots/launcher-tr.png" alt="X17C launcher: oyun sayfası" width="49%"> <img src="docs/screenshots/assets-tr.png" alt="X17C launcher: assets düzenleyicisi" width="49%">
 
 Kurulum dosyası yalnız launcher'ı kurar, yönetici izni istemez. Oyunu launcher'daki **Kur** düğmesi indirir. Eski bir X17C klasörün varsa launcher ayarlarını oradan alabilir, eski klasör değişmez. DDNet kullanıyorsan oyun ilk açılışta tuşlarını, adını ve skinini oradan alır.
 
@@ -27,6 +29,8 @@ Kurulum dosyası yalnız launcher'ı kurar, yönetici izni istemez. Oyunu launch
 X17C is a game client for gores players, built on DDNet and TClient.
 
 **[Download X17C (Windows 10 and 11, 64 bit)](../../releases/latest/download/X17C-Setup.exe)**
+
+<img src="docs/screenshots/launcher-en.png" alt="X17C launcher: game page" width="49%"> <img src="docs/screenshots/assets-en.png" alt="X17C launcher: assets editor" width="49%">
 
 The setup program installs only the launcher and needs no administrator. The **Install** button of the launcher gets the game. If you have an old X17C folder, the launcher can take your settings from it and leaves the old folder as it is. If you play DDNet, the game takes your keys, name and skin from there at its first start.
 
